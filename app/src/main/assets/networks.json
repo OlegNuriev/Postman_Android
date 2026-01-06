@@ -1,0 +1,24 @@
+[
+  {
+    "id": "home-start",
+    "ssid": "****************",
+    "password": "**************",
+    "baseUrl": "http://",
+    "updateEndpoint": "/api/update"
+  },
+  {
+    "id": "home-backup",
+    "ssid": "************",
+    "password": "************",
+    "baseUrl": "http://",
+    "updateEndpoint": "/api/update?mode=backup"
+  },
+  {
+    "id": "home-test",
+    "ssid": "********",
+    "password": "************",
+    "baseUrl": "http://",
+    "updateEndpoint": "/api/update?mode=test"
+  }
+]
+
